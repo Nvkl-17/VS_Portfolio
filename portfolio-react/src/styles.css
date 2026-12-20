@@ -1,0 +1,63 @@
+:root{--bg:#fbf3df;--panel:#fdf8ea;--ink:#0b0b0b;--lime:#e6ff1f;--onlime:#0b0b0b;--navbg:#0b0b0b;--navfg:#fff;--mut:#3c3c36;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121210;--panel:#1b1b17;--ink:#f4efd9;--navbg:#000;--navfg:#f4efd9;--mut:#cfc9b0}}
+:root[data-theme="dark"]{--bg:#121210;--panel:#1b1b17;--ink:#f4efd9;--navbg:#000;--navfg:#f4efd9;--mut:#cfc9b0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.5;background-image:linear-gradient(rgba(128,128,100,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(128,128,100,.08) 1px,transparent 1px);background-size:24px 24px}
+h1,h2,h3,.mono{font-family:"Chakra Petch","Courier New",monospace;margin:0}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:16px}
+.nav{display:flex;align-items:center;gap:8px 20px;flex-wrap:wrap;background:var(--navbg);color:var(--navfg);padding:10px 16px;border:2px solid var(--ink)}
+.nav .logo{color:var(--lime);font-weight:700;letter-spacing:.08em;text-decoration:none;font-family:"Chakra Petch",monospace}
+.nav nav{display:flex;flex-wrap:wrap;gap:6px 18px;flex:1}
+.nav nav a{text-decoration:none;font-family:"Chakra Petch",monospace;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+.nav nav a.active{color:var(--lime);border-bottom:2px solid var(--lime)}
+.win{display:flex;gap:8px}.win i{width:22px;height:22px;background:var(--lime);display:block}
+.box{border:2px solid var(--ink);background:var(--panel);margin-top:16px;position:relative}
+.hero{display:grid;grid-template-columns:260px 1fr auto;gap:28px;padding:28px;align-items:center;overflow:hidden}
+.photo{aspect-ratio:1/1.1;background:var(--lime);border:2px solid var(--ink);display:grid;place-items:center;font:700 84px "Chakra Petch",monospace;color:var(--onlime);clip-path:polygon(0 3%,96% 0,100% 100%,0 100%)}
+.hello{letter-spacing:.2em;font-family:"Chakra Petch",monospace;font-weight:700;display:flex;align-items:center;gap:14px}
+.hello:after{content:"";height:2px;width:180px;background:var(--ink)}
+.hero h1{font-size:clamp(40px,7vw,84px);line-height:1;text-transform:uppercase;letter-spacing:.01em;margin:6px 0 10px}
+.tag{display:inline-block;background:var(--lime);color:var(--onlime);padding:4px 14px;letter-spacing:.35em;font:700 18px "Chakra Petch",monospace;text-transform:uppercase}
+.hero p{max-width:460px;font-size:18px;color:var(--mut)}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:10px 20px;border:2px solid var(--ink);text-decoration:none;font:700 14px "Chakra Petch",monospace;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;background:transparent;color:var(--ink)}
+.btn.dark{background:#0b0b0b;color:var(--lime)}
+.glyph{font:700 110px "Chakra Petch",monospace;position:relative;padding:30px 10px}
+.glyph:before{content:"";position:absolute;top:-10px;right:-10px;width:100px;height:80px;background:radial-gradient(var(--ink) 2px,transparent 2.5px) 0 0/20px 20px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.panel{border:2px solid var(--ink);background:var(--panel);margin-top:16px}
+.ptop{display:flex;justify-content:space-between;align-items:stretch;border-bottom:2px solid var(--ink)}
+.tab{background:var(--lime);color:var(--onlime);padding:8px 28px 8px 16px;font-size:20px;letter-spacing:.12em;text-transform:uppercase;border-right:2px solid var(--ink);display:flex;gap:12px;align-items:center}
+.va{align-self:center;padding-right:16px;font-size:14px;text-decoration:none;font-weight:500}
+.pbody{padding:18px 20px}
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chip{border:2px solid var(--ink);border-radius:8px;padding:8px 16px;background:var(--panel);font-weight:500}
+.tl{border-left:3px solid var(--ink);margin-left:8px;padding-left:22px}
+.it{position:relative;padding-bottom:16px;margin-bottom:14px;border-bottom:1px solid rgba(128,128,100,.5)}
+.it:last-child{border:0;margin:0;padding-bottom:0}
+.it:before{content:"";position:absolute;left:-31px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--lime);border:3px solid var(--ink)}
+.it .r{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.it h3{font-size:19px}.it .d{font-size:14px;color:var(--mut)}
+.it ul{margin:6px 0 0;padding-left:18px;color:var(--mut)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{border:2px solid var(--ink);border-radius:8px;padding:16px;background:var(--panel)}
+.ico{display:inline-grid;place-items:center;width:40px;height:40px;background:#0b0b0b;color:var(--lime);font:700 16px "Chakra Petch",monospace;margin-bottom:8px}
+.card h3{font-size:18px}.card p{color:var(--mut);margin:6px 0 10px;font-size:15px}
+.card a,.lk{background:var(--lime);color:var(--onlime);text-decoration:none;padding:0 4px;font-weight:500}
+.sub{font:700 16px "Chakra Petch",monospace;letter-spacing:.1em;text-transform:uppercase;margin:18px 0 10px}
+.in{width:100%;padding:10px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);font:inherit;margin-bottom:12px}
+.foot{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center;background:var(--navbg);color:var(--navfg);padding:14px 20px;margin-top:16px;border:2px solid var(--ink);font-size:14px}
+.foot b{color:var(--lime)}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.photo{max-width:220px}.glyph{display:none}.grid2{grid-template-columns:1fr}.hello:after{width:60px}}
+.photo{overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover}
+a:focus-visible,button:focus-visible,.in:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.nav nav a:hover,.btn:hover{background:var(--lime);color:var(--onlime)}
+.fallback{padding:40px;text-align:center}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+
+.btn.lime{background:var(--lime);color:var(--onlime)}
+.btn.sm{padding:4px 12px;font-size:13px;border-color:var(--lime)}
+.nav .btn.lime:hover{background:var(--navfg);color:#0b0b0b}
