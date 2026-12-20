@@ -20,7 +20,7 @@ export const SK={"Languages":["Python","Java","Groovy","JavaScript"],"Big Data &
 export const PAGES=["home","about","experience","skills","projects","certificates","contact"];
 
 // Put your photo in /public (e.g. public/photo.jpg) and set PHOTO = "photo.jpg"
-export const PHOTO = "pr.jpeg";
+export const PHOTO = "pp.jpeg";
 export const NAME = "Vithya Sri";
 
 // Resume file lives in /public. Replace the PDF to update the download.
